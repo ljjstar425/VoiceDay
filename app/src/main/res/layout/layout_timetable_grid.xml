@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tableTimetable"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:stretchColumns="*">
+
+    <!-- 헤더 행 (공백 + 요일) -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:text="월"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:text="화"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:text="수"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:text="목"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:text="금"
+            android:gravity="center" />
+    </TableRow>
+
+    <!-- 9, 10, 11, 12, 1, 2, 3, 4, 5 교시 행들 -->
+    <!-- 9-10시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="9:00 - 10:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 10-11시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="10:00 - 11:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 11-12시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="11:00 - 12:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 12-13시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="12:00 - 13:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 13-14시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="13:00 - 14:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 14-15시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="14:00 - 15:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 15-16시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="15:00 - 16:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 16-17시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="16:00 - 17:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 17-18시 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:text="17:00 - 18:00"
+            android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+        <TextView android:layout_width="0dp" android:layout_height="36dp"/>
+    </TableRow>
+
+    <!-- 11, 12, 1, 2, 3, 4, 5 도 같은 패턴으로 추가 -->
+    <!-- ... -->
+
+</TableLayout>

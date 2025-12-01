@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 상단 회색 바(드래그 핸들 느낌은 여기서는 생략가능) -->
+
+    <!-- 검색창 -->
+    <EditText
+        android:id="@+id/etSearchFriend"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_search"
+        android:hint="검색"
+        android:paddingStart="40dp"
+        android:drawablePadding="8dp"
+        android:singleLine="true"/>
+
+    <!-- 친구 목록 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvFriends"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Chip 배경색 (연한 회색) -->
+    <color name="chip_background">#FFF2F2F2</color>
+
+    <!-- Chip 테두리색 (조금 더 진한 회색) -->
+    <color name="chip_stroke">#FFBDBDBD</color>
+</resources>
